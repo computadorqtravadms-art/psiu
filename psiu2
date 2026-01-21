@@ -1,0 +1,24 @@
+[
+  {
+    "name": "SuperTux",
+    "downloads": [
+      {
+        "title": "Windows",
+        "uris": [
+          "https://github.com/SuperTux/supertux/releases/download/v0.6.3/SuperTux-v0.6.3-win64.msi"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Minetest",
+    "downloads": [
+      {
+        "title": "Windows",
+        "uris": [
+          "https://github.com/minetest/minetest/releases/download/5.8.0/minetest-5.8.0-win64.zip"
+        ]
+      }
+    ]
+  }
+]
